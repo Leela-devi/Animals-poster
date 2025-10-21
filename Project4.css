@@ -1,0 +1,27 @@
+
+
+
+div{
+    padding:20px;
+    display: flex;
+    
+    text-align: center;
+    background-color: hsl(355, 96%, 74%);
+}
+img{
+    width: 200px;
+    height: 200px;
+}
+figure{
+    background-color:lch(71.31% 42.78 249.69);
+    padding: 10%;
+    border-radius: 10%;
+}
+p{
+    color: blue;
+    font-size:15px;
+}
+h2{
+    font-size: 30px;
+    color: blue;
+}
